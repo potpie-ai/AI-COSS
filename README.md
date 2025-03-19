@@ -144,6 +144,7 @@ This README contains a curated list of agentic open-source companies, organized 
 | Super AGI | [TransformerOptimus/SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | [superagi.com](https://superagi.com/) | A dev-first open source autonomous AI agent framework enabling developers to build, manage & run useful autonomous agents. |
 | GPT Researcher | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [gptr.dev](https://gptr.dev/) | LLM based autonomous agent that conducts deep local and web research on any topic and generates a long report with citations. |
 | Hexabot | [hexastack/hexabot](https://github.com/hexastack/hexabot) | [hexabot.ai](http://hexabot.ai) | Hexabot is an open-source AI chatbot / agent builder. It allows you to create and manage multi-channel and multilingual chatbots / agents with ease. |
+| GrowthToolz | [GrowthToolz/GrowthToolz](https://github.com/Growthtoolz) | [growthtoolz.com](http://growthtoolz.com) | GrowthToolz is agent based automation tool for Prospecting |
 
 ### Voice
 
